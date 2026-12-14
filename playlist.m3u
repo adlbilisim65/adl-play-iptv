@@ -1,0 +1,25 @@
+#EXTM3U
+
+# --- CANLI TV KANALLARI ---
+#EXTINF:-1 tvg-id="NASA.us" tvg-name="NASA TV Public" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_logo.svg" group-title="Canli TV - Belgesel",NASA TV Public (Live)
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Red_Bull_TV_logo.svg/512px-Red_Bull_TV_logo.svg.png" group-title="Canli TV - Spor",Red Bull TV (Live)
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="DW.de" tvg-name="DW English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/512px-Deutsche_Welle_symbol_2012.svg.png" group-title="Canli TV - Haber",DW English (Live)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+# --- FILMLER (VOD) ---
+#EXTINF:-1 tvg-name="Big Buck Bunny (2008)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/440px-Big_buck_bunny_poster_big.jpg" group-title="Filmler - Animasyon",Big Buck Bunny (2008)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-name="Tears of Steel (2012)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Tears_of_Steel_poster.jpg/440px-Tears_of_Steel_poster.jpg" group-title="Filmler - Bilim Kurgu",Tears of Steel (2012)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+#EXTINF:-1 tvg-name="Sintel (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/440px-Sintel_poster.jpg" group-title="Filmler - Fantastik",Sintel (2010)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+
+# --- DIZILER (SERIES - SEZON & BOLUM FORMATI) ---
+#EXTINF:-1 tvg-name="Blender Open Series S01E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/440px-Big_buck_bunny_poster_big.jpg" group-title="Diziler - Open Movies",Blender Open Series S01E01 - Big Buck Bunny
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-name="Blender Open Series S01E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/440px-Sintel_poster.jpg" group-title="Diziler - Open Movies",Blender Open Series S01E02 - Sintel
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 tvg-name="Blender Open Series S01E03" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Tears_of_Steel_poster.jpg/440px-Tears_of_Steel_poster.jpg" group-title="Diziler - Open Movies",Blender Open Series S01E03 - Tears of Steel
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
