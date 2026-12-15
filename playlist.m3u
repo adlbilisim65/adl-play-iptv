@@ -1,34 +1,21 @@
 #EXTM3U
-
-# === CANLI TV (LIVE) ===
 #EXTINF:-1 tvg-id="dw" tvg-name="DW English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/512px-Deutsche_Welle_symbol_2012.svg.png" group-title="News",DW English
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
-
 #EXTINF:-1 tvg-id="france24" tvg-name="France 24 English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/512px-FRANCE_24_logo.svg.png" group-title="News",France 24 English
 https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8
-
 #EXTINF:-1 tvg-id="aljazeera" tvg-name="Al Jazeera English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/512px-Aljazeera_eng.svg.png" group-title="News",Al Jazeera English
 https://live-hls-web-aje.getaj.net/AJE/index.m3u8
-
-# === FİLMLER (MOVIES - .mp4 uzantılı) ===
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/440px-Big_buck_bunny_poster_big.jpg" group-title="Movies",Big Buck Bunny (2008)
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
-
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4?path=/movie/
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Elephants_Dream_s5_proog.jpg/440px-Elephants_Dream_s5_proog.jpg" group-title="Movies",Elephants Dream (2006)
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
-
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4?path=/movie/
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Sintel_poster.jpg/440px-Sintel_poster.jpg" group-title="Movies",Sintel (2010)
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
-
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4?path=/movie/
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/440px-Tears_of_Steel_poster.jpg" group-title="Movies",Tears of Steel (2012)
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
-
-# === DİZİLER (SERIES - S01E01 formatlı ve .mp4 uzantılı) ===
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4?path=/movie/
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/440px-Big_buck_bunny_poster_big.jpg" group-title="Series",Blender Classics S01E01 - Big Buck Bunny
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
-
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4?path=/series/
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Elephants_Dream_s5_proog.jpg/440px-Elephants_Dream_s5_proog.jpg" group-title="Series",Blender Classics S01E02 - Elephants Dream
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
-
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4?path=/series/
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Sintel_poster.jpg/440px-Sintel_poster.jpg" group-title="Series",Blender Classics S02E01 - Sintel
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4?path=/series/
